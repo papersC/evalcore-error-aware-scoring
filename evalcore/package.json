@@ -1,0 +1,47 @@
+{
+  "name": "evalcore",
+  "version": "1.0.0",
+  "description": "",
+  "main": "src/server.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "jest",
+    "db:setup": "node src/db/setup.js",
+    "db:test": "node src/db/testDb.js",
+    "check:site": "node src/browser/checkAccessibility.js",
+    "check:lighthouse": "node src/browser/checkLighthouse.js",
+    "check:inp": "node src/browser/checkInp.js",
+    "test:browser": "node --experimental-vm-modules node_modules/jest/bin/jest.js --config jest.browser.config.js",
+    "check:performance": "node src/browser/checkPerformance.js",
+    "check:variance": "node src/browser/checkVariance.js",
+    "check:compare": "node src/browser/checkCompare.js",
+    "check:security": "node src/browser/checkSecurity.js",
+    "check:zapscan": "node src/browser/checkZapScan.js",
+    "check:zap": "node src/browser/checkZap.js",
+    "check:usability": "node src/browser/checkUsability.js",
+    "check:privacy": "node src/browser/checkPrivacy.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@axe-core/puppeteer": "^4.13.0",
+    "connect-pg-simple": "^10.0.0",
+    "dotenv": "^18.0.5",
+    "ejs": "^7.0.1",
+    "express": "^5.2.1",
+    "express-rate-limit": "^8.7.1",
+    "express-session": "^1.19.0",
+    "helmet": "^8.3.0",
+    "lighthouse": "13.5.0",
+    "pg": "^8.23.1",
+    "puppeteer": "^25.13.0"
+  },
+  "devDependencies": {
+    "jest": "^30.5.2"
+  }
+}

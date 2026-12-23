@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <%- include('partials/head', { title: scan.status === 'failed' ? 'Scan failed' : 'Scan in progress' }) %>
+</head>
+<body>
+  <div class="app">
+    <%- include('partials/header', { active: 'new' }) %>
+    <main class="progress-page">
+      <div class="progress-card">
+        <% const inProgress = scan.status === 'queued' || scan.status === 'running'; %>
+        <% if (inProgress) { %>
+          <div class="scanner-visual">
+            <span class="scanner-ring outer"></span>
+            <span class="scanner-ring middle"></span>
+            <span class="scanner-core"><%- icon('search', 30) %></span>
+          </div>
+          <p class="eyebrow">SCAN IN PROGRESS</p>
+          <h1>We’re checking your website</h1>
+        <% } else { %>
+          <p class="eyebrow">SCAN FAILED</p>
+          <h1>We could not finish this scan</h1>
+        <% } %>
+
+        <p class="progress-url"><%- icon('globe', 18) %><%= scan.url %></p>
+        <% if (scan.final_url && scan.final_url !== scan.url) { %>
+          <p class="page-note">Address after redirects: <strong><%= scan.final_url %></strong></p>
+        <% } %>
+
+        <div class="progress-details">
+          <% if (inProgress) { %>
+            <div class="progress-label">
+              <span id="scan-status" role="status">
+                <% if (scan.status === 'queued') { %>The scan is waiting to start.<% } else { %>The scan is running.<% } %>
+              </span>
+            </div>
+            <div class="progress-track indeterminate" role="progressbar" aria-label="Scan progress"><span></span></div>
+            <p>This page updates by itself. A scan evaluates up to 5 pages of the website, so it can take several minutes.</p>
+          <% } else { %>
+            <div class="progress-label"><span id="scan-status" role="status">The scan failed.</span></div>
+            <% if (scan.error_message) { %><p class="form-error" role="alert"><%= scan.error_message %></p><% } %>
+          <% } %>
+        </div>
+
+        <% if (inProgress) { %>
+          <div class="progress-reassurance">
+            <%- icon('info', 18) %>
+            You can leave this page. Your scan will be saved in My scans when it is ready.
+          </div>
+          <p><a href="/scan/<%= scan.id %>">Refresh this page</a></p>
+          <script src="/scan-status.js" defer data-scan-id="<%= scan.id %>"></script>
+        <% } else { %>
+          <p>
+            <a class="button primary" href="/">Scan another website</a>
+          </p>
+          <section class="delete-scan" aria-labelledby="delete-heading">
+            <h2 id="delete-heading">Delete this scan</h2>
+            <% if (deleteOn) { %>
+              <p class="page-note">Scans are kept for <%= retentionDays %> days. This scan will be deleted automatically on <strong><%= deleteOn %></strong>, or you can delete it now.</p>
+            <% } %>
+            <form method="POST" action="/scan/<%= scan.id %>/delete">
+              <input type="hidden" name="_csrf" value="<%= locals.csrfToken || '' %>">
+              <button class="button secondary" type="submit">Delete this scan</button>
+            </form>
+          </section>
+        <% } %>
+      </div>
+    </main>
+    <%- include('partials/footer') %>
+  </div>
+</body>
+</html>

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <%- include('partials/head', { title: 'EvalCore' }) %>
+</head>
+<body>
+  <div class="app">
+    <%- include('partials/header', { active: 'new' }) %>
+    <main>
+      <section class="hero">
+        <div class="hero-inner">
+          <p class="eyebrow light">WEBSITE EVALUATION, MADE SIMPLE</p>
+          <h1>How well does your<br>website work?</h1>
+          <p>Get a clear score and practical recommendations across accessibility, usability, performance and security.</p>
+
+          <% if (locals.currentUser) { %>
+            <% if (locals.notice) { %>
+              <p class="notice-banner" role="status"><%= notice %></p>
+            <% } %>
+            <% if (error) { %>
+              <p class="form-error" role="alert"><%= error %></p>
+            <% } %>
+            <div class="scan-form"><form method="POST" action="/scan">
+              <input type="hidden" name="_csrf" value="<%= locals.csrfToken || '' %>">
+              <label for="url">Enter the website address</label>
+              <div class="url-field">
+                <%- icon('globe', 22) %>
+                <input type="text" id="url" name="url" value="<%= url %>"
+                       placeholder="https://www.yourwebsite.com" maxlength="2048" required>
+                <button class="button primary" type="submit">Scan website <%- icon('arrow-right') %></button>
+              </div>
+              <p class="scan-note"><%- icon('clock', 17) %>A scan checks up to 5 pages and can take several minutes.</p>
+            </form></div>
+          <% } else { %>
+            <p><a class="button primary" href="/login">Log in</a> <a class="button secondary" href="/register">Create an account</a></p>
+            <p class="scan-note">Log in or create an account to evaluate a website.</p>
+          <% } %>
+        </div>
+      </section>
+
+      <% if (locals.currentUser && locals.recent && recent.length > 0) { %>
+        <section class="content-section recent-section">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">YOUR ACTIVITY</p>
+              <h2>Recent scans</h2>
+            </div>
+            <a class="text-button" href="/scans">View all scans <%- icon('arrow-right', 17) %></a>
+          </div>
+          <div class="recent-grid">
+            <% recent.forEach(function (scan) { %>
+              <a class="recent-card" href="/scan/<%= scan.id %>">
+                <div class="site-icon"><%- icon('globe') %></div>
+                <div class="recent-info">
+                  <h3><%= scan.site %></h3>
+                  <p>Scanned <%= scan.recentDate %></p>
+                </div>
+                <% if (scan.hasScore) { %>
+                  <div class="score-compact <%= scan.ratingClass %>"><strong><%= scan.scoreText %></strong><span>/ 5</span></div>
+                  <span class="rating <%= scan.ratingClass %>"><%- icon(scan.ratingClass === 'poor' || scan.ratingClass === 'needs' ? 'warning' : 'check', 15) %> <%= scan.rating %></span>
+                <% } else { %>
+                  <div class="score-compact"><strong>-</strong></div>
+                  <span class="rating"><%= scan.statusText %></span>
+                <% } %>
+                <span class="icon-button" aria-hidden="true"><%- icon('arrow-right') %></span>
+              </a>
+            <% }); %>
+          </div>
+        </section>
+      <% } %>
+
+      <section class="trust-strip">
+        <div><%- icon('search') %><span><strong>20 criteria</strong> checked automatically</span></div>
+        <div><%- icon('file') %><span><strong>Plain-English</strong> recommendations</span></div>
+        <div><%- icon('lock') %><span><strong>Private by default</strong> and deleted after 30 days</span></div>
+      </section>
+    </main>
+    <%- include('partials/footer') %>
+  </div>
+</body>
+</html>

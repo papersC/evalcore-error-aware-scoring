@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <%- include('partials/head', { title: 'Scan results' }) %>
+</head>
+<body>
+  <div class="app">
+    <%- include('partials/header', { active: 'new' }) %>
+    <main class="page-shell">
+      <%- include('partials/page-title', { back: '/scans', eyebrow: 'SCAN RESULTS', heading: view ? view.headline : 'Scan results', subtitle: scan.url }) %>
+
+      <% if (scan.final_url && scan.final_url !== scan.url) { %>
+        <p class="page-note">Address after redirects: <strong><%= scan.final_url %></strong></p>
+      <% } %>
+      <p id="scan-status" class="sr-only" role="status">The scan is finished.</p>
+      <% if (scan.error_message) { %><p class="form-error"><%= scan.error_message %></p><% } %>
+
+      <% if (!view) { %>
+        <p>No measurements yet. The scanning modules are added in the next sprints.</p>
+      <% } else { %>
+        <section class="result-summary">
+          <div class="overall-score">
+            <div class="score-ring tone-<%= view.ratingClass || 'none' %> <%= ringClass(view.hasScore ? Number(view.overallText) : 0) %>">
+              <strong><%= view.overallText %></strong>
+              <span>out of 5</span>
+            </div>
+            <div>
+              <% if (view.hasScore) { %>
+                <span class="rating <%= view.ratingClass %>"><%- icon(view.ratingClass === 'poor' || view.ratingClass === 'needs' ? 'warning' : 'check', 15) %> <%= view.rating %></span>
+              <% } %>
+              <h2>Overall score</h2>
+              <p><%= view.sentence %></p>
+            </div>
+          </div>
+          <div class="summary-actions">
+            <a class="button primary" href="/scan/<%= scan.id %>/findings">View findings <%- icon('arrow-right') %></a>
+            <a class="button secondary" href="/scan/<%= scan.id %>/recommendations">View recommendations</a>
+            <a class="button secondary icon-only-mobile" href="/scan/<%= scan.id %>/report"><%- icon('download') %> Download report</a>
+          </div>
+        </section>
+
+        <section class="dashboard-section">
+          <div class="section-heading compact">
+            <div>
+              <p class="eyebrow">SCORE BREAKDOWN</p>
+              <h2>Four areas evaluated</h2>
+            </div>
+            <p>Each score is an average of its criteria.</p>
+          </div>
+          <div class="category-grid">
+            <% view.areas.forEach(function (area) { %>
+              <article class="category-card">
+                <div class="category-top">
+                  <span class="category-icon"><%- icon(area.icon) %></span>
+                  <span class="mini-score"><strong><%= area.scoreText %></strong> / 5</span>
+                </div>
+                <h3><%= area.name %></h3>
+                <p><%= area.detail %></p>
+                <div class="mini-track tone-<%= area.ratingClass || 'none' %>"><span class="<%= pctClass(area.score) %>"></span></div>
+              </article>
+            <% }); %>
+          </div>
+        </section>
+
+        <section class="dashboard-section pages-evaluated" aria-labelledby="pages-heading">
+          <div class="section-heading compact">
+            <div>
+              <p class="eyebrow">PAGE DETAILS</p>
+              <h2 id="pages-heading">Pages evaluated</h2>
+            </div>
+            <p><%= view.pagesCount %> <%= view.pagesCount === 1 ? 'page' : 'pages' %> evaluated</p>
+          </div>
+          <div class="table-card">
+            <table>
+              <thead>
+                <tr><th scope="col">Page</th><th scope="col">Page score</th><th scope="col">Result</th></tr>
+              </thead>
+              <tbody>
+                <% view.pages.forEach(function (page) { %>
+                  <tr class="<%= page.isLowest ? 'lowest-row' : '' %>">
+                    <td>
+                      <span class="page-path" title="<%= page.url %>"><%= page.path %></span>
+                      <% if (page.isMain && view.multi) { %><span class="lowest-label">Submitted page</span><% } %>
+                      <% if (page.isLowest) { %><span class="lowest-label">Lowest score</span><% } %>
+                    </td>
+                    <td><strong><%= page.scoreText %></strong> / 5</td>
+                    <td>
+                      <% if (page.hasScore) { %>
+                        <span class="rating <%= page.ratingClass %>"><%- icon(page.ratingClass === 'poor' || page.ratingClass === 'needs' ? 'warning' : 'check', 14) %> <%= page.rating %></span>
+                      <% } else { %>-<% } %>
+                    </td>
+                  </tr>
+                <% }); %>
+              </tbody>
+            </table>
+          </div>
+          <% if (view.pagesNote) { %><p class="page-note"><%= view.pagesNote %></p><% } %>
+          <% if (view.skipped.length > 0) { %>
+            <p class="page-note">These pages were found on the website but could not be evaluated:</p>
+            <ul class="page-note">
+              <% view.skipped.forEach(function (page) { %><li><%= page.url %>: <%= page.reason %></li><% }); %>
+            </ul>
+          <% } %>
+          <% if (view.multi) { %>
+            <p class="page-note">The score of the website is the average of the scores of the pages. HTTPS, cookies, injection protection and the privacy policy describe the whole website and are measured once.</p>
+          <% } %>
+        </section>
+
+        <section class="dashboard-section">
+          <details class="measure-details">
+            <summary class="text-button">All measurements and scores</summary>
+            <section class="score-summary" aria-labelledby="score-heading">
+              <h2 id="score-heading">Score</h2>
+              <% if (summary.hasScore) { %>
+                <p class="overall">Overall score: <strong><%= summary.overallText %> out of 5</strong> (<strong><%= summary.overallRating %></strong>)</p>
+              <% } else { %>
+                <p class="overall">There is no score yet, because no criterion could be scored.</p>
+              <% } %>
+              <div class="table-card">
+                <table class="areas">
+                  <caption>Scores by area</caption>
+                  <thead>
+                    <tr>
+                      <th scope="col">Area</th>
+                      <th scope="col">Score (out of 5)</th>
+                      <th scope="col">Rating</th>
+                      <th scope="col">Criteria scored</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <% summary.areas.forEach(function (area) { %>
+                      <tr>
+                        <th scope="row"><%= area.dimension %></th>
+                        <td><%= area.scoreText %></td>
+                        <td><%= area.rating === '' ? 'Not rated' : area.rating %></td>
+                        <td>
+                          <%= area.scoredText %>
+                          <% if (area.notScored.length > 0) { %><span class="detail">(not scored: <%= area.notScored.join(', ') %>)</span><% } %>
+                        </td>
+                      </tr>
+                    <% }); %>
+                  </tbody>
+                </table>
+              </div>
+              <p class="page-note">A criterion that does not apply to the page, or that could not be measured, is left out of the averages. It is never counted as 0.</p>
+            </section>
+
+            <div class="table-card measure-table">
+              <table class="results">
+                <caption>Measurements and scores</caption>
+                <thead>
+                  <tr>
+                    <th scope="col">Criterion</th>
+                    <th scope="col">Name</th>
+                    <th scope="col">Measured value</th>
+                    <th scope="col">Score</th>
+                    <th scope="col">Notes</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <% results.forEach(function (row) { %>
+                    <tr>
+                      <td><%= row.code %></td>
+                      <td><%= row.name %></td>
+                      <td><%= row.valueText === null ? 'Not available' : row.valueText %></td>
+                      <td>
+                        <strong><%= row.scoreText %></strong>
+                        <% if (row.scoreNote) { %><br><span class="detail"><%= row.scoreNote %></span><% } %>
+                      </td>
+                      <td>
+                        <% if (row.finding) { %><p class="finding"><%= row.finding %></p><% } %>
+                        <% if (row.note) { %><p class="note"><%= row.note %></p><% } %>
+                        <% if (row.evidence.length > 0) { %>
+                          <details class="evidence">
+                            <summary>Show evidence (<%= row.evidenceCount %>)</summary>
+                            <% row.evidence.forEach(function (group) { %>
+                              <h3><%= group.title %></h3>
+                              <ul>
+                                <% group.items.forEach(function (item) { %>
+                                  <li>
+                                    <% if (item.label) { %><strong><%= item.label %></strong><br><% } %>
+                                    <% if (item.selector) { %><span class="selector"><%= item.selector %></span><br><% } %>
+                                    <% if (item.html) { %><code><%= item.html %></code><% } %>
+                                    <% if (item.detail) { %><br><span class="detail"><%= item.detail %></span><% } %>
+                                  </li>
+                                <% }); %>
+                                <% if (group.more > 0) { %><li>and <%= group.more %> more</li><% } %>
+                              </ul>
+                            <% }); %>
+                          </details>
+                        <% } %>
+                      </td>
+                    </tr>
+                  <% }); %>
+                </tbody>
+              </table>
+            </div>
+          </details>
+        </section>
+      <% } %>
+
+      <section class="retention-note delete-scan" aria-labelledby="delete-heading">
+        <%- icon('clock', 19) %>
+        <div>
+          <h2 id="delete-heading" class="sr-only">Delete this scan</h2>
+          <% if (deleteOn) { %>
+            <p>Scans are kept for <%= retentionDays %> days. This scan will be deleted automatically on <strong><%= deleteOn %></strong>, or you can delete it now.</p>
+          <% } %>
+          <form method="POST" action="/scan/<%= scan.id %>/delete">
+            <input type="hidden" name="_csrf" value="<%= locals.csrfToken || '' %>">
+            <button class="button small secondary" type="submit">Delete this scan</button>
+          </form>
+        </div>
+      </section>
+    </main>
+    <%- include('partials/footer') %>
+  </div>
+</body>
+</html>

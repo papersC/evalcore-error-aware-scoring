@@ -1,0 +1,111 @@
+{
+  "criterionCode": "A20",
+  "measuredValue": 5,
+  "details": {
+    "source": "privacy-policy",
+    "measured": true,
+    "applicable": true,
+    "measurement": {
+      "unit": "rubric",
+      "max": 5,
+      "rulesVersion": "appendix-a20-reading-1",
+      "linkOnPage": true,
+      "inFooter": true,
+      "opened": 2,
+      "languages": {
+        "en": {
+          "url": "https://foundation.wikimedia.org/wiki/Policy:Privacy_policy",
+          "chars": 41948,
+          "truncated": false,
+          "keyMissing": [],
+          "minorMissing": [],
+          "sections": {
+            "collection": {
+              "present": true,
+              "quote": "(a) your real name, address, phone number, email address, password, identification number on government-issued ID, IP address, user-agent information, payment a"
+            },
+            "use": {
+              "present": true,
+              "quote": "We and our service providers use your information for the legitimate purpose of pursuing our charitable mission, including:"
+            },
+            "sharing": {
+              "present": true,
+              "quote": "We use and share your Personal Information when you give us specific permission to do so, for legal reasons, and in the other circumstances described below."
+            },
+            "rights": {
+              "present": true,
+              "quote": "If you would like to request access to or removal of your Personal Information, you may contact us."
+            },
+            "contact": {
+              "present": true,
+              "quote": "please email us at privacy@wikimedia.org or contact us directly."
+            },
+            "retention": {
+              "present": true,
+              "quote": "In most instances, Personal Information is deleted, aggregated or de-identified after 90 days. Non-Personal Information may be retained indefinitely as appropri"
+            },
+            "security": {
+              "present": true,
+              "quote": "We use a variety of physical and technical measures, policies, and procedures (such as access control procedures, network firewalls, and physical security) desi"
+            },
+            "cookies": {
+              "present": true,
+              "quote": "Cookies, which are used to enhance the security of our sites and to deliver our services,"
+            },
+            "changes": {
+              "present": true,
+              "quote": "Substantial changes to this Policy will not be made until after a public comment period of at least 30 days."
+            }
+          }
+        },
+        "ar": {
+          "url": "https://foundation.wikimedia.org/wiki/Policy:Privacy_policy/ar",
+          "chars": 36879,
+          "truncated": false,
+          "keyMissing": [],
+          "minorMissing": [],
+          "sections": {
+            "collection": {
+              "present": true,
+              "quote": "(أ) اسمك الحقيقي، وعنوانك، ورقم هاتفك، وعنوان بريدك الإلكتروني، وكلمة المرور، ورقم تحقيق الشخصية الموجود على بطاقة تحقيق الشخصية الصادرة عن حكومة بلدك، وعنوان I"
+            },
+            "use": {
+              "present": true,
+              "quote": "نستخدم نحن ومقدمو الخدمات معلوماتك للغرض المشروع المتمثل في تحقيق رسالتنا الخيرية، بما في ذلك:"
+            },
+            "sharing": {
+              "present": true,
+              "quote": "نحن لا نباع ولا نؤجر بياناتك، كما أننا لا نستخدمها لكي نبيع لك أي شيء."
+            },
+            "rights": {
+              "present": true,
+              "quote": "إذا أردت طلب صلاحية وصول إلى معلوماتك الشخصية أو إزالتها، يمكنك التواصل معنا."
+            },
+            "contact": {
+              "present": true,
+              "quote": "يرجى مراسلتنا عبر البريد الإلكتروني privacy@wikimedia.org أو تواصل معنا مباشرة."
+            },
+            "retention": {
+              "present": true,
+              "quote": "ما لم يرد نص خلاف ذلك في هذه السياسة، لا نحتفظ بمعلوماتك الشخصية إلا بقدر ما هو ضروري لصيانة مواقع ويكيميديا وفهمها وتطويرها أو للامتثال للقانون المعمول به."
+            },
+            "security": {
+              "present": true,
+              "quote": "نستخدم مجموعة متنوعة من التدابير والسياسات والإجراءات المادية والفنية للمساعدة في حماية معلوماتك من الوصول أو الاستخدام أو الإفصاح غير المصرح به."
+            },
+            "cookies": {
+              "present": true,
+              "quote": "كما نستخدم مجموعة متنوعة من التقنيات شائعة الاستخدام، مثل: ملفات تعريف الارتباط cookies، لجمع المعلومات المتعلقة بكيفية استخدامك مواقع ويكيميديا"
+            },
+            "changes": {
+              "present": true,
+              "quote": "لن يتم إجراء تغييرات جوهرية على هذه السياسة إلا بعد فترة لملاحظات العامة لا تقل عن 30 يومًا."
+            }
+          }
+        }
+      },
+      "provider": "gemini",
+      "model": "gemini-flash-lite-latest"
+    }
+  }
+}

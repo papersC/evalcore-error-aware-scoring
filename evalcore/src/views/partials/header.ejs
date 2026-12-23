@@ -1,0 +1,20 @@
+<header class="site-header">
+  <a class="logo-button" href="/">
+    <img class="logo logo-wordmark" src="/img/evalcore-logo-wordmark.png" alt="EvalCore">
+  </a>
+  <nav aria-label="Main navigation">
+    <% if (locals.currentUser) { %>
+      <a href="/" class="<%= active === 'new' ? 'active' : '' %>"><%- icon('plus', 18) %> New scan</a>
+      <a href="/scans" class="<%= active === 'scans' ? 'active' : '' %>"><%- icon('file', 18) %> My scans</a>
+      <span class="nav-divider"></span>
+      <span class="sr-only">Logged in as <strong><%= currentUser.email %></strong></span>
+      <form class="inline-form" method="POST" action="/logout">
+        <input type="hidden" name="_csrf" value="<%= locals.csrfToken || '' %>">
+        <button type="submit"><%- icon('logout', 18) %> Log out</button>
+      </form>
+    <% } else { %>
+      <a href="/login" class="<%= active === 'login' ? 'active' : '' %>">Log in</a>
+      <a href="/register" class="<%= active === 'register' ? 'active' : '' %>">Create account</a>
+    <% } %>
+  </nav>
+</header>

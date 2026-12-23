@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <%- include('partials/head', { title: 'Log in' }) %>
+</head>
+<body>
+  <div class="app">
+  <%- include('partials/header', { active: 'login' }) %>
+  <main class="auth-shell">
+    <%- include('partials/auth-intro') %>
+    <section class="auth-form-panel">
+      <div class="auth-form-wrap">
+        <p class="eyebrow">WELCOME BACK</p>
+        <h2>Log in to EvalCore</h2>
+        <p class="form-lead">Enter your details to continue to your scans.</p>
+
+        <% if (notice) { %>
+          <p class="notice-banner" role="status"><%= notice %></p>
+        <% } %>
+        <% if (errors.form) { %>
+          <p class="form-error" role="alert"><%= errors.form %></p>
+        <% } %>
+
+        <form method="POST" action="/login" novalidate>
+          <input type="hidden" name="_csrf" value="<%= locals.csrfToken || '' %>">
+
+          <label for="email">Email address</label>
+          <input type="email" id="email" name="email" value="<%= email %>" placeholder="you@company.com"
+                 autocomplete="username" maxlength="254" required>
+
+          <label for="password">Password</label>
+          <div class="password-field">
+            <input type="password" id="password" name="password" placeholder="Your password"
+                   autocomplete="current-password" maxlength="128" required>
+            <button type="button" class="show-password" data-toggle-password="password" hidden>Show</button>
+          </div>
+
+          <button class="button primary auth-submit" type="submit">Log in <%- icon('arrow-right') %></button>
+        </form>
+        <p class="auth-switch">New to EvalCore? <a href="/register">Create an account</a></p>
+      </div>
+    </section>
+  </main>
+  <%- include('partials/footer') %>
+  </div>
+  <script src="/ui.js" defer></script>
+</body>
+</html>

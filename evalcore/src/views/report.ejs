@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <%- include('partials/head', { title: 'Download report' }) %>
+</head>
+<body>
+  <div class="app">
+    <%- include('partials/header', { active: 'new' }) %>
+    <main class="page-shell">
+      <%- include('partials/page-title', { back: '/scan/' + scan.id, eyebrow: 'EXPORT RESULTS', heading: 'Download report', subtitle: scan.url }) %>
+
+      <div class="report-layout">
+        <section class="report-preview">
+          <div class="paper">
+            <div class="paper-header">
+              <img class="logo logo-wordmark" src="/img/evalcore-logo-wordmark.png" alt="EvalCore">
+              <span>Website evaluation report</span>
+            </div>
+            <p class="eyebrow">EVALUATION SUMMARY</p>
+            <h2><%= card.site %></h2>
+            <p class="paper-date">Prepared <%= model.date %> · <%= view.pagesCount %> <%= view.pagesCount === 1 ? 'page' : 'pages' %> evaluated</p>
+            <div class="paper-score">
+              <div><strong><%= view.overallText %></strong><span>/ 5</span></div>
+              <div>
+                <% if (view.hasScore) { %>
+                  <span class="rating <%= view.ratingClass %>"><%- icon(view.ratingClass === 'poor' || view.ratingClass === 'needs' ? 'warning' : 'check', 15) %> <%= view.rating %></span>
+                <% } %>
+                <p>Overall score</p>
+              </div>
+            </div>
+            <div class="paper-categories">
+              <% view.areas.forEach(function (area) { %>
+                <div><span><%= area.name %></span><strong><%= area.scoreText %></strong></div>
+              <% }); %>
+            </div>
+            <div class="paper-summary">
+              <h3>Summary</h3>
+              <% if (model.counts.total === 0) { %>
+                <p>No issues were found in the criteria that were scored.</p>
+              <% } else { %>
+                <p>This website has <%= model.counts.total %> <%= model.counts.total === 1 ? 'issue' : 'issues' %> across the pages evaluated<% if (model.counts.High > 0) { %>. Start with the <%= model.counts.High %> high-priority <%= model.counts.High === 1 ? 'finding' : 'findings' %> to make the greatest improvement<% } %>.</p>
+              <% } %>
+              <span></span><span></span><span class="short"></span>
+            </div>
+            <div class="paper-footer">EvalCore · Clear website evaluation</div>
+          </div>
+          <span class="preview-caption">Report preview</span>
+        </section>
+
+        <aside class="download-panel">
+          <p class="eyebrow">CHOOSE A FORMAT</p>
+          <h2>Your report is ready</h2>
+          <p>Both formats include the score summary, all findings and your recommendations.</p>
+          <a class="download-option" href="/scan/<%= scan.id %>/report.pdf" download>
+            <span class="file-type">PDF</span>
+            <span><strong>Download PDF</strong><small>Best for sharing or printing</small></span>
+            <%- icon('download') %>
+          </a>
+          <a class="download-option" href="/scan/<%= scan.id %>/report.html" download>
+            <span class="file-type html">HTML</span>
+            <span><strong>Download HTML</strong><small>Open in any web browser</small></span>
+            <%- icon('download') %>
+          </a>
+          <div class="privacy-note">
+            <%- icon('lock', 18) %>
+            <p><strong>Your report is private.</strong> Only you can access this scan. It will be deleted automatically after <%= retentionDays %> days<% if (deleteOn) { %> (on <%= deleteOn %>)<% } %>.</p>
+          </div>
+        </aside>
+      </div>
+    </main>
+    <%- include('partials/footer') %>
+  </div>
+</body>
+</html>

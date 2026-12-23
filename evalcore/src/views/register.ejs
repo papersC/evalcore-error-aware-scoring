@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <%- include('partials/head', { title: 'Create an account' }) %>
+</head>
+<body>
+  <div class="app">
+  <%- include('partials/header', { active: 'register' }) %>
+  <main class="auth-shell">
+    <%- include('partials/auth-intro') %>
+    <section class="auth-form-panel">
+      <div class="auth-form-wrap">
+        <p class="eyebrow">GET STARTED</p>
+        <h2>Create your account</h2>
+        <p class="form-lead">Start checking your website in just a few minutes.</p>
+
+        <% if (notice) { %>
+          <p class="notice-banner" role="status"><%= notice %></p>
+        <% } %>
+        <% if (errors.form) { %>
+          <p class="form-error" role="alert"><%= errors.form %></p>
+        <% } else if (errors.email || errors.password || errors.confirmPassword) { %>
+          <p class="form-error" role="alert">Please correct the problems below.</p>
+        <% } %>
+
+        <form method="POST" action="/register" novalidate>
+          <input type="hidden" name="_csrf" value="<%= locals.csrfToken || '' %>">
+
+          <label for="email">Email address</label>
+          <input type="email" id="email" name="email" value="<%= email %>" placeholder="you@company.com"
+                 autocomplete="email" maxlength="254" required
+                 <% if (errors.email) { %>aria-invalid="true" aria-describedby="email-error"<% } %>>
+          <% if (errors.email) { %><p class="field-error" id="email-error"><%= errors.email %></p><% } %>
+
+          <label for="password">Password</label>
+          <div class="password-field">
+            <input type="password" id="password" name="password" placeholder="At least 12 characters"
+                   autocomplete="new-password" maxlength="128" required
+                   <% if (errors.password) { %>aria-invalid="true" aria-describedby="password-hint password-error"<% } else { %>aria-describedby="password-hint"<% } %>>
+            <button type="button" class="show-password" data-toggle-password="password" hidden>Show</button>
+          </div>
+          <p class="field-note" id="password-hint">Use at least 12 characters. A sentence of a few words works well.</p>
+          <% if (errors.password) { %><p class="field-error" id="password-error"><%= errors.password %></p><% } %>
+
+          <label for="confirmPassword">Confirm password</label>
+          <div class="password-field">
+            <input type="password" id="confirmPassword" name="confirmPassword" placeholder="Type the password again"
+                   autocomplete="new-password" maxlength="128" required
+                   <% if (errors.confirmPassword) { %>aria-invalid="true" aria-describedby="confirm-error"<% } %>>
+            <button type="button" class="show-password" data-toggle-password="confirmPassword" hidden>Show</button>
+          </div>
+          <% if (errors.confirmPassword) { %><p class="field-error" id="confirm-error"><%= errors.confirmPassword %></p><% } %>
+
+          <button class="button primary auth-submit" type="submit">Create account <%- icon('arrow-right') %></button>
+        </form>
+        <p class="auth-switch">Already have an account? <a href="/login">Log in</a></p>
+      </div>
+    </section>
+  </main>
+  <%- include('partials/footer') %>
+  </div>
+  <script src="/ui.js" defer></script>
+</body>
+</html>

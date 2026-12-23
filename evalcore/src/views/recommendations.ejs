@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <%- include('partials/head', { title: 'Recommendations' }) %>
+</head>
+<body>
+  <div class="app">
+    <%- include('partials/header', { active: 'new' }) %>
+    <main class="page-shell">
+      <%- include('partials/page-title', { back: '/scan/' + scan.id, eyebrow: 'YOUR ACTION PLAN', heading: 'Recommendations', subtitle: scan.url + ' · Ordered by priority' }) %>
+
+      <div class="recommendation-intro">
+        <div>
+          <%- icon('info') %>
+          <p><strong>Start at the top.</strong> Fixing high-priority items first will have the greatest positive impact on your website.</p>
+        </div>
+        <a class="button secondary" href="/scan/<%= scan.id %>/report"><%- icon('download') %> Download report</a>
+      </div>
+
+      <div class="recommendations-list">
+        <% if (items.length === 0) { %>
+          <p class="page-note">There are no recommendations, because every criterion that was scored reached the highest score.</p>
+        <% } %>
+        <% items.forEach(function (item, index) { %>
+          <details class="recommendation-card" <%= index === 0 ? 'open' : '' %>>
+            <summary class="recommendation-heading">
+              <span class="recommendation-number"><%= item.number %></span>
+              <span class="recommendation-title">
+                <span>
+                  <span class="severity <%= item.key %>"><%- icon(item.icon, 15) %><%= item.severity %></span>
+                  <span class="category-label"><%= item.category %></span>
+                </span>
+                <strong><%= item.title %></strong>
+              </span>
+              <span class="expand-icon"><%- icon('chevron-down') %></span>
+            </summary>
+            <div class="recommendation-content">
+              <div>
+                <h3>What we found</h3>
+                <p><%= item.found %></p>
+              </div>
+              <div>
+                <h3>Why it matters</h3>
+                <p><%= item.why %></p>
+              </div>
+              <div>
+                <h3>Steps to fix</h3>
+                <ol>
+                  <% item.steps.forEach(function (step) { %><li><%= step %></li><% }); %>
+                </ol>
+              </div>
+            </div>
+          </details>
+        <% }); %>
+      </div>
+    </main>
+    <%- include('partials/footer') %>
+  </div>
+</body>
+</html>

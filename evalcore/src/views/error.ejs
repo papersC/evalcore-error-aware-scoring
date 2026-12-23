@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <%- include('partials/head', { title: title }) %>
+</head>
+<body>
+  <div class="app">
+    <%- include('partials/header', { active: '' }) %>
+    <main class="page-shell">
+      <p class="eyebrow">SOMETHING WENT WRONG</p>
+      <h1><%= title %></h1>
+      <p><%= message %></p>
+      <p><a class="button primary" href="/">Back to the home page</a></p>
+    </main>
+    <%- include('partials/footer') %>
+  </div>
+</body>
+</html>

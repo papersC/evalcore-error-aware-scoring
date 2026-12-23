@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <%- include('partials/head', { title: 'My scans' }) %>
+</head>
+<body>
+  <div class="app">
+    <%- include('partials/header', { active: 'scans' }) %>
+    <main class="page-shell scans-page">
+      <div class="scans-title">
+        <div>
+          <p class="eyebrow">YOUR HISTORY</p>
+          <h1>My scans</h1>
+          <p>Open past results or start a new website evaluation.</p>
+        </div>
+        <a class="button primary" href="/"><%- icon('plus') %> New scan</a>
+      </div>
+      <div class="retention-note">
+        <%- icon('clock', 19) %>
+        <p><strong><%= retentionDays %>-day storage:</strong> Saved scans are deleted automatically after <%= retentionDays %> days.</p>
+      </div>
+
+      <div class="scans-table table-card">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">Website</th>
+              <th scope="col">Date</th>
+              <th scope="col">Status</th>
+              <th scope="col">Score</th>
+              <th scope="col"><span class="sr-only">Actions</span></th>
+            </tr>
+          </thead>
+          <tbody>
+            <% scans.forEach(function (scan) { %>
+              <tr>
+                <td>
+                  <div class="scan-site">
+                    <span class="site-icon"><%- icon('globe', 19) %></span>
+                    <span><strong><%= scan.site %></strong><small><%= scan.url %></small></span>
+                  </div>
+                </td>
+                <td><%= scan.date %></td>
+                <td><span class="complete-status"><% if (scan.status === 'done') { %><%- icon('check', 14) %> <% } %><%= scan.statusText %></span></td>
+                <td>
+                  <% if (scan.hasScore) { %>
+                    <div class="table-score"><strong><%= scan.scoreText %></strong><span>/ 5</span><small class="<%= scan.ratingClass %>"><%= scan.rating %></small></div>
+                  <% } else { %>-<% } %>
+                </td>
+                <td>
+                  <div class="row-actions">
+                    <a class="button small secondary" href="/scan/<%= scan.id %>">Open</a>
+                    <% if (scan.status === 'done' || scan.status === 'failed') { %>
+                      <form class="inline-form" method="POST" action="/scan/<%= scan.id %>/delete" data-delete-form data-site="<%= scan.site %>">
+                        <input type="hidden" name="_csrf" value="<%= locals.csrfToken || '' %>">
+                        <button class="delete-button" type="submit" aria-label="Delete scan for <%= scan.site %>"><%- icon('trash', 18) %></button>
+                      </form>
+                    <% } %>
+                  </div>
+                </td>
+              </tr>
+            <% }); %>
+            <% if (scans.length === 0) { %>
+              <tr><td colspan="5" class="empty-state">You have no saved scans.</td></tr>
+            <% } %>
+          </tbody>
+        </table>
+      </div>
+
+      <dialog id="delete-dialog" class="dialog-shell" aria-labelledby="delete-title">
+        <section class="modal">
+          <button class="modal-close" type="button" aria-label="Close dialog" data-close><%- icon('x') %></button>
+          <span class="modal-icon"><%- icon('trash') %></span>
+          <p class="eyebrow">DELETE SCAN</p>
+          <h2 id="delete-title">Delete this scan?</h2>
+          <p>This will permanently delete the results and report for <strong id="delete-site">this website</strong>. This action cannot be undone.</p>
+          <div class="modal-actions">
+            <button class="button secondary" type="button" data-close>Keep scan</button>
+            <button class="button danger" type="button" data-confirm>Delete scan</button>
+          </div>
+        </section>
+      </dialog>
+    </main>
+    <%- include('partials/footer') %>
+  </div>
+  <script src="/ui.js" defer></script>
+</body>
+</html>

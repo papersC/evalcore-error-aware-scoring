@@ -1,0 +1,321 @@
+id,rule,crit,kind,expected,lang,status,score,value,review,why,flag
+de46e4-Passed-1,de46e4,A4,structure,Passed,html,scored,5.0,100.0,0.0,100%,False
+de46e4-Passed-2,de46e4,A4,structure,Passed,html,scored,5.0,100.0,0.0,100%,False
+de46e4-Passed-3,de46e4,A4,structure,Passed,html,scored,5.0,100.0,0.0,100%,False
+de46e4-Passed-4,de46e4,A4,structure,Passed,html,scored,5.0,100.0,0.0,100%,False
+de46e4-Passed-5,de46e4,A4,structure,Passed,html,scored,5.0,100.0,0.0,100%,False
+de46e4-Failed-1,de46e4,A4,structure,Failed,html,scored,3.0,75.0,0.0,75%,True
+de46e4-Failed-2,de46e4,A4,structure,Failed,html,scored,3.0,75.0,0.0,75%,True
+de46e4-Failed-3,de46e4,A4,structure,Failed,html,scored,2.0,66.66,0.0,66.66%,True
+de46e4-Failed-4,de46e4,A4,structure,Failed,html,scored,3.0,75.0,0.0,75%,True
+de46e4-Failed-5,de46e4,A4,structure,Failed,html,scored,3.0,75.0,0.0,75%,True
+de46e4-Failed-6,de46e4,A4,structure,Failed,html,scored,3.0,80.0,0.0,80%,True
+de46e4-Failed-7,de46e4,A4,structure,Failed,html,scored,2.0,66.66,0.0,66.66%,True
+de46e4-Failed-8,de46e4,A4,structure,Failed,html,scored,3.0,75.0,0.0,75%,True
+de46e4-Failed-9,de46e4,A4,structure,Failed,html,scored,3.0,75.0,0.0,75%,True
+de46e4-Inapplicable-1,de46e4,A4,structure,Inapplicable,html,scored,5.0,100.0,0.0,100%,False
+de46e4-Inapplicable-2,de46e4,A4,structure,Inapplicable,html,scored,5.0,100.0,0.0,100%,False
+de46e4-Inapplicable-3,de46e4,A4,structure,Inapplicable,html,scored,5.0,100.0,0.0,100%,False
+de46e4-Inapplicable-4,de46e4,A4,structure,Inapplicable,html,scored,5.0,100.0,0.0,100%,False
+de46e4-Inapplicable-5,de46e4,A4,structure,Inapplicable,html,scored,5.0,100.0,0.0,100%,False
+ucwvc8-Passed-1,ucwvc8,A4,meaning,Passed,html,scored,5.0,100.0,0.0,100%,False
+ucwvc8-Passed-2,ucwvc8,A4,meaning,Passed,html,scored,5.0,100.0,0.0,100%,False
+ucwvc8-Passed-3,ucwvc8,A4,meaning,Passed,html,scored,5.0,100.0,0.0,100%,False
+ucwvc8-Passed-4,ucwvc8,A4,meaning,Passed,html,scored,5.0,100.0,0.0,100%,False
+ucwvc8-Failed-1,ucwvc8,A4,meaning,Failed,html,scored,5.0,100.0,0.0,100%,False
+ucwvc8-Failed-2,ucwvc8,A4,meaning,Failed,html,scored,5.0,100.0,0.0,100%,False
+ucwvc8-Failed-3,ucwvc8,A4,meaning,Failed,html,scored,5.0,100.0,0.0,100%,False
+ucwvc8-Failed-4,ucwvc8,A4,meaning,Failed,html,scored,5.0,100.0,0.0,100%,False
+ucwvc8-Failed-5,ucwvc8,A4,meaning,Failed,html,scored,5.0,100.0,0.0,100%,False
+ucwvc8-Inapplicable-1,ucwvc8,A4,meaning,Inapplicable,svg,scored,5.0,100.0,0.0,100%,False
+ucwvc8-Inapplicable-2,ucwvc8,A4,meaning,Inapplicable,html,scored,0.0,0.0,0.0,0%,True
+ucwvc8-Inapplicable-3,ucwvc8,A4,meaning,Inapplicable,html,scored,2.0,66.66,0.0,66.66%,True
+ucwvc8-Inapplicable-4,ucwvc8,A4,meaning,Inapplicable,html,scored,5.0,100.0,0.0,100%,False
+ucwvc8-Inapplicable-5,ucwvc8,A4,meaning,Inapplicable,html,scored,3.0,75.0,0.0,75%,True
+ucwvc8-Inapplicable-6,ucwvc8,A4,meaning,Inapplicable,html,scored,3.0,75.0,0.0,75%,True
+8fc3b6-Passed-1,8fc3b6,A1,structure,Passed,html,scored,5.0,100.0,0.0,100%,False
+8fc3b6-Passed-2,8fc3b6,A1,structure,Passed,html,scored,5.0,100.0,0.0,100%,False
+8fc3b6-Passed-3,8fc3b6,A1,structure,Passed,html,scored,5.0,100.0,0.0,100%,False
+8fc3b6-Passed-4,8fc3b6,A1,structure,Passed,html,scored,5.0,100.0,0.0,100%,False
+8fc3b6-Failed-1,8fc3b6,A1,structure,Failed,html,scored,0.0,0.0,0.0,0%,True
+8fc3b6-Failed-2,8fc3b6,A1,structure,Failed,html,scored,0.0,0.0,0.0,0%,True
+8fc3b6-Failed-3,8fc3b6,A1,structure,Failed,html,scored,0.0,0.0,0.0,0%,True
+8fc3b6-Failed-4,8fc3b6,A1,structure,Failed,html,scored,0.0,0.0,0.0,0%,True
+8fc3b6-Failed-5,8fc3b6,A1,structure,Failed,html,scored,2.0,50.0,0.0,50%,True
+8fc3b6-Failed-6,8fc3b6,A1,structure,Failed,html,scored,0.0,0.0,0.0,0%,True
+8fc3b6-Inapplicable-1,8fc3b6,A1,structure,Inapplicable,html,scored,5.0,100.0,0.0,100%,False
+8fc3b6-Inapplicable-2,8fc3b6,A1,structure,Inapplicable,html,not-applicable,,,0.0,"The page has no images, so there is nothing to describe.",False
+8fc3b6-Inapplicable-3,8fc3b6,A1,structure,Inapplicable,html,not-applicable,,,0.0,"The page has no images, so there is nothing to describe.",False
+8fc3b6-Inapplicable-4,8fc3b6,A1,structure,Inapplicable,html,not-applicable,,,0.0,"The page has no images, so there is nothing to describe.",False
+8fc3b6-Inapplicable-5,8fc3b6,A1,structure,Inapplicable,html,scored,5.0,100.0,0.0,100%,False
+8fc3b6-Inapplicable-6,8fc3b6,A1,structure,Inapplicable,html,scored,5.0,100.0,0.0,100%,False
+8fc3b6-Inapplicable-7,8fc3b6,A1,structure,Inapplicable,html,not-applicable,,,0.0,"The page has no images, so there is nothing to describe.",False
+8fc3b6-Inapplicable-8,8fc3b6,A1,structure,Inapplicable,html,scored,5.0,100.0,0.0,100%,False
+afw4f7-Passed-1,afw4f7,A2,structure,Passed,html,scored,5.0,100.0,0.0,100%,False
+afw4f7-Passed-2,afw4f7,A2,structure,Passed,html,not-applicable,,,1.0,1 text element could not be checked automatically.,False
+afw4f7-Passed-3,afw4f7,A2,structure,Passed,html,not-applicable,,,1.0,1 text element could not be checked automatically.,False
+afw4f7-Passed-4,afw4f7,A2,structure,Passed,html,scored,5.0,100.0,0.0,100%,False
+afw4f7-Passed-5,afw4f7,A2,structure,Passed,html,scored,5.0,100.0,0.0,100%,False
+afw4f7-Passed-6,afw4f7,A2,structure,Passed,html,scored,5.0,100.0,0.0,100%,False
+afw4f7-Passed-7,afw4f7,A2,structure,Passed,html,not-applicable,,,1.0,1 text element could not be checked automatically.,False
+afw4f7-Passed-8,afw4f7,A2,structure,Passed,html,scored,5.0,100.0,0.0,100%,False
+afw4f7-Passed-9,afw4f7,A2,structure,Passed,html,scored,5.0,100.0,0.0,100%,False
+afw4f7-Passed-10,afw4f7,A2,structure,Passed,html,scored,5.0,100.0,0.0,100%,False
+afw4f7-Passed-11,afw4f7,A2,structure,Passed,html,scored,5.0,100.0,0.0,100%,False
+afw4f7-Failed-1,afw4f7,A2,structure,Failed,html,scored,0.0,0.0,0.0,0%,True
+afw4f7-Failed-2,afw4f7,A2,structure,Failed,html,not-applicable,,,1.0,1 text element could not be checked automatically.,False
+afw4f7-Failed-3,afw4f7,A2,structure,Failed,html,not-applicable,,,1.0,1 text element could not be checked automatically.,False
+afw4f7-Failed-4,afw4f7,A2,structure,Failed,html,scored,0.0,0.0,0.0,0%,True
+afw4f7-Failed-5,afw4f7,A2,structure,Failed,html,scored,0.0,0.0,0.0,0%,True
+afw4f7-Failed-6,afw4f7,A2,structure,Failed,html,scored,0.0,0.0,0.0,0%,True
+afw4f7-Failed-7,afw4f7,A2,structure,Failed,html,not-applicable,,,1.0,1 text element could not be checked automatically.,False
+afw4f7-Failed-8,afw4f7,A2,structure,Failed,html,scored,2.0,50.0,0.0,50%,True
+afw4f7-Failed-9,afw4f7,A2,structure,Failed,html,scored,0.0,0.0,0.0,0%,True
+afw4f7-Failed-10,afw4f7,A2,structure,Failed,html,scored,0.0,0.0,0.0,0%,True
+afw4f7-Failed-11,afw4f7,A2,structure,Failed,html,scored,0.0,0.0,0.0,0%,True
+afw4f7-Inapplicable-1,afw4f7,A2,structure,Inapplicable,html,not-applicable,,,0.0,The page has no visible text to check.,False
+afw4f7-Inapplicable-2,afw4f7,A2,structure,Inapplicable,html,not-applicable,,,0.0,The page has no visible text to check.,False
+afw4f7-Inapplicable-3,afw4f7,A2,structure,Inapplicable,html,not-applicable,,,1.0,1 text element could not be checked automatically.,False
+afw4f7-Inapplicable-4,afw4f7,A2,structure,Inapplicable,html,not-applicable,,,1.0,1 text element could not be checked automatically.,False
+afw4f7-Inapplicable-5,afw4f7,A2,structure,Inapplicable,html,not-applicable,,,0.0,The page has no visible text to check.,False
+afw4f7-Inapplicable-6,afw4f7,A2,structure,Inapplicable,html,not-applicable,,,0.0,The page has no visible text to check.,False
+afw4f7-Inapplicable-7,afw4f7,A2,structure,Inapplicable,html,not-applicable,,,0.0,The page has no visible text to check.,False
+afw4f7-Inapplicable-8,afw4f7,A2,structure,Inapplicable,html,not-applicable,,,0.0,The page has no visible text to check.,False
+afw4f7-Inapplicable-9,afw4f7,A2,structure,Inapplicable,html,not-applicable,,,0.0,The page has no visible text to check.,False
+afw4f7-Inapplicable-10,afw4f7,A2,structure,Inapplicable,html,not-applicable,,,0.0,The page has no visible text to check.,False
+afw4f7-Inapplicable-11,afw4f7,A2,structure,Inapplicable,html,not-applicable,,,0.0,The page has no visible text to check.,False
+97a4e1-Passed-1,97a4e1,A5,structure,Passed,html,scored,5.0,100.0,0.0,100%,False
+97a4e1-Passed-2,97a4e1,A5,structure,Passed,html,scored,5.0,100.0,0.0,100%,False
+97a4e1-Passed-3,97a4e1,A5,structure,Passed,html,scored,5.0,100.0,0.0,100%,False
+97a4e1-Passed-4,97a4e1,A5,structure,Passed,html,scored,5.0,100.0,0.0,100%,False
+97a4e1-Passed-5,97a4e1,A5,structure,Passed,html,scored,5.0,100.0,0.0,100%,False
+97a4e1-Passed-6,97a4e1,A5,structure,Passed,html,scored,5.0,100.0,0.0,100%,False
+97a4e1-Passed-7,97a4e1,A5,structure,Passed,html,scored,5.0,100.0,0.0,100%,False
+97a4e1-Failed-1,97a4e1,A5,structure,Failed,html,scored,0.0,0.0,0.0,0%,True
+97a4e1-Failed-2,97a4e1,A5,structure,Failed,html,scored,0.0,0.0,0.0,0%,True
+97a4e1-Failed-3,97a4e1,A5,structure,Failed,html,scored,0.0,0.0,0.0,0%,True
+97a4e1-Failed-4,97a4e1,A5,structure,Failed,html,scored,0.0,0.0,0.0,0%,True
+97a4e1-Failed-5,97a4e1,A5,structure,Failed,html,scored,0.0,0.0,0.0,0%,True
+97a4e1-Inapplicable-1,97a4e1,A5,structure,Inapplicable,html,not-applicable,,,0.0,"The page has no buttons, links or form fields to label.",False
+97a4e1-Inapplicable-2,97a4e1,A5,structure,Inapplicable,html,not-applicable,,,0.0,"The page has no buttons, links or form fields to label.",False
+97a4e1-Inapplicable-3,97a4e1,A5,structure,Inapplicable,html,scored,5.0,100.0,0.0,100%,False
+97a4e1-Inapplicable-4,97a4e1,A5,structure,Inapplicable,html,not-applicable,,,0.0,"The page has no buttons, links or form fields to label.",False
+97a4e1-Inapplicable-5,97a4e1,A5,structure,Inapplicable,html,scored,5.0,100.0,0.0,100%,False
+off6ek-Passed-1,off6ek,A4,meaning,Passed,html,scored,5.0,100.0,0.0,100%,False
+off6ek-Passed-2,off6ek,A4,meaning,Passed,html,scored,5.0,100.0,0.0,100%,False
+off6ek-Passed-3,off6ek,A4,meaning,Passed,html,scored,5.0,100.0,0.0,100%,False
+off6ek-Passed-4,off6ek,A4,meaning,Passed,html,scored,5.0,100.0,0.0,100%,False
+off6ek-Passed-5,off6ek,A4,meaning,Passed,html,scored,5.0,100.0,0.0,100%,False
+off6ek-Failed-1,off6ek,A4,meaning,Failed,html,scored,5.0,100.0,0.0,100%,False
+off6ek-Failed-2,off6ek,A4,meaning,Failed,html,scored,5.0,100.0,0.0,100%,False
+off6ek-Failed-3,off6ek,A4,meaning,Failed,html,scored,5.0,100.0,0.0,100%,False
+off6ek-Failed-4,off6ek,A4,meaning,Failed,html,scored,5.0,100.0,0.0,100%,False
+off6ek-Inapplicable-1,off6ek,A4,meaning,Inapplicable,svg,scored,5.0,100.0,0.0,100%,False
+off6ek-Inapplicable-2,off6ek,A4,meaning,Inapplicable,html,scored,5.0,100.0,0.0,100%,False
+off6ek-Inapplicable-3,off6ek,A4,meaning,Inapplicable,html,scored,5.0,100.0,0.0,100%,False
+off6ek-Inapplicable-4,off6ek,A4,meaning,Inapplicable,html,scored,5.0,100.0,0.0,100%,False
+off6ek-Inapplicable-5,off6ek,A4,meaning,Inapplicable,html,scored,5.0,100.0,0.0,100%,False
+5b7ae0-Passed-1,5b7ae0,A4,structure,Passed,html,scored,5.0,100.0,0.0,100%,False
+5b7ae0-Passed-2,5b7ae0,A4,structure,Passed,html,scored,5.0,100.0,0.0,100%,False
+5b7ae0-Passed-3,5b7ae0,A4,structure,Passed,html,scored,5.0,100.0,0.0,100%,False
+5b7ae0-Failed-1,5b7ae0,A4,structure,Failed,html,scored,2.0,66.66,0.0,66.66%,True
+5b7ae0-Failed-2,5b7ae0,A4,structure,Failed,html,scored,2.0,66.66,0.0,66.66%,True
+5b7ae0-Inapplicable-1,5b7ae0,A4,structure,Inapplicable,svg,scored,5.0,100.0,0.0,100%,False
+5b7ae0-Inapplicable-2,5b7ae0,A4,structure,Inapplicable,svg,scored,0.0,0.0,0.0,0%,True
+5b7ae0-Inapplicable-3,5b7ae0,A4,structure,Inapplicable,xml,scored,5.0,100.0,0.0,100%,False
+5b7ae0-Inapplicable-4,5b7ae0,A4,structure,Inapplicable,xhtml,scored,5.0,100.0,0.0,100%,False
+5b7ae0-Inapplicable-5,5b7ae0,A4,structure,Inapplicable,html,scored,5.0,100.0,0.0,100%,False
+5b7ae0-Inapplicable-6,5b7ae0,A4,structure,Inapplicable,html,scored,5.0,100.0,0.0,100%,False
+5b7ae0-Inapplicable-7,5b7ae0,A4,structure,Inapplicable,html,scored,5.0,100.0,0.0,100%,False
+59796f-Passed-1,59796f,A1,structure,Passed,html,scored,5.0,100.0,0.0,100%,False
+59796f-Passed-2,59796f,A1,structure,Passed,html,scored,5.0,100.0,0.0,100%,False
+59796f-Passed-3,59796f,A1,structure,Passed,html,scored,5.0,100.0,0.0,100%,False
+59796f-Passed-4,59796f,A1,structure,Passed,html,scored,5.0,100.0,0.0,100%,False
+59796f-Failed-1,59796f,A1,structure,Failed,html,scored,0.0,0.0,0.0,0%,True
+59796f-Failed-2,59796f,A1,structure,Failed,html,scored,0.0,0.0,0.0,0%,True
+59796f-Failed-3,59796f,A1,structure,Failed,html,scored,0.0,0.0,0.0,0%,True
+59796f-Inapplicable-1,59796f,A1,structure,Inapplicable,html,not-applicable,,,0.0,"The page has no images, so there is nothing to describe.",False
+59796f-Inapplicable-2,59796f,A1,structure,Inapplicable,html,not-applicable,,,0.0,"The page has no images, so there is nothing to describe.",False
+59796f-Inapplicable-3,59796f,A1,structure,Inapplicable,html,scored,5.0,100.0,0.0,100%,False
+59796f-Inapplicable-4,59796f,A1,structure,Inapplicable,html,scored,5.0,100.0,0.0,100%,False
+59796f-Inapplicable-5,59796f,A1,structure,Inapplicable,html,not-applicable,,,0.0,"The page has no images, so there is nothing to describe.",False
+80af7b-Passed-1,80af7b,A3,structure,Passed,html,scored,5.0,100.0,,100%,False
+80af7b-Passed-2,80af7b,A3,structure,Passed,html,scored,5.0,100.0,,100%,False
+80af7b-Passed-3,80af7b,A3,structure,Passed,html,not-applicable,,,,The page has no interactive elements to test with the keyboard.,False
+80af7b-Passed-4,80af7b,A3,structure,Passed,html,scored,3.0,75.0,,75%,True
+80af7b-Passed-5,80af7b,A3,structure,Passed,html,scored,3.0,75.0,,75%,True
+80af7b-Passed-6,80af7b,A3,structure,Passed,html,scored,3.0,80.0,,80%,True
+80af7b-Passed-7,80af7b,A3,structure,Passed,html,scored,2.0,66.66,,66.66%,True
+80af7b-Failed-1,80af7b,A3,structure,Failed,html,scored,1.0,33.33,,33.33%,True
+80af7b-Failed-2,80af7b,A3,structure,Failed,html,scored,1.0,33.33,,33.33%,True
+80af7b-Failed-3,80af7b,A3,structure,Failed,html,scored,3.0,75.0,,75%,True
+80af7b-Failed-4,80af7b,A3,structure,Failed,html,scored,3.0,75.0,,75%,True
+80af7b-Failed-5,80af7b,A3,structure,Failed,html,scored,3.0,75.0,,75%,True
+80af7b-Inapplicable-1,80af7b,A3,structure,Inapplicable,html,not-applicable,,,,The page has no interactive elements to test with the keyboard.,False
+80af7b-Inapplicable-2,80af7b,A3,structure,Inapplicable,html,not-applicable,,,,The page has no interactive elements to test with the keyboard.,False
+80af7b-Inapplicable-3,80af7b,A3,structure,Inapplicable,html,not-applicable,,,,The page has no interactive elements to test with the keyboard.,False
+80af7b-Inapplicable-4,80af7b,A3,structure,Inapplicable,html,not-applicable,,,,The page has no interactive elements to test with the keyboard.,False
+5effbb-Passed-1,5effbb,A5,meaning,Passed,html,scored,5.0,100.0,0.0,100%,False
+5effbb-Passed-2,5effbb,A5,meaning,Passed,html,scored,5.0,100.0,0.0,100%,False
+5effbb-Passed-3,5effbb,A5,meaning,Passed,html,scored,5.0,100.0,0.0,100%,False
+5effbb-Passed-4,5effbb,A5,meaning,Passed,html,scored,5.0,100.0,0.0,100%,False
+5effbb-Passed-5,5effbb,A5,meaning,Passed,html,scored,5.0,100.0,0.0,100%,False
+5effbb-Passed-6,5effbb,A5,meaning,Passed,html,scored,5.0,100.0,0.0,100%,False
+5effbb-Passed-7,5effbb,A5,meaning,Passed,html,scored,5.0,100.0,0.0,100%,False
+5effbb-Passed-8,5effbb,A5,meaning,Passed,html,scored,5.0,100.0,0.0,100%,False
+5effbb-Passed-9,5effbb,A5,meaning,Passed,html,scored,5.0,100.0,0.0,100%,False
+5effbb-Passed-10,5effbb,A5,meaning,Passed,html,scored,5.0,100.0,0.0,100%,False
+5effbb-Failed-1,5effbb,A5,meaning,Failed,html,scored,5.0,100.0,0.0,100%,False
+5effbb-Failed-2,5effbb,A5,meaning,Failed,html,scored,5.0,100.0,0.0,100%,False
+5effbb-Failed-3,5effbb,A5,meaning,Failed,html,scored,5.0,100.0,0.0,100%,False
+5effbb-Failed-4,5effbb,A5,meaning,Failed,html,scored,5.0,100.0,0.0,100%,False
+5effbb-Failed-5,5effbb,A5,meaning,Failed,html,scored,5.0,100.0,0.0,100%,False
+5effbb-Failed-6,5effbb,A5,meaning,Failed,html,scored,5.0,100.0,0.0,100%,False
+5effbb-Failed-7,5effbb,A5,meaning,Failed,html,scored,5.0,100.0,0.0,100%,False
+5effbb-Inapplicable-1,5effbb,A5,meaning,Inapplicable,html,scored,5.0,100.0,0.0,100%,False
+5effbb-Inapplicable-2,5effbb,A5,meaning,Inapplicable,html,not-applicable,,,0.0,"The page has no buttons, links or form fields to label.",False
+5effbb-Inapplicable-3,5effbb,A5,meaning,Inapplicable,html,not-applicable,,,0.0,"The page has no buttons, links or form fields to label.",False
+c487ae-Passed-1,c487ae,A5,structure,Passed,html,scored,5.0,100.0,0.0,100%,False
+c487ae-Passed-2,c487ae,A5,structure,Passed,html,scored,5.0,100.0,0.0,100%,False
+c487ae-Passed-3,c487ae,A5,structure,Passed,html,scored,5.0,100.0,0.0,100%,False
+c487ae-Passed-4,c487ae,A5,structure,Passed,html,scored,5.0,100.0,0.0,100%,False
+c487ae-Passed-5,c487ae,A5,structure,Passed,html,scored,5.0,100.0,0.0,100%,False
+c487ae-Passed-6,c487ae,A5,structure,Passed,html,scored,5.0,100.0,0.0,100%,False
+c487ae-Passed-7,c487ae,A5,structure,Passed,html,scored,5.0,100.0,0.0,100%,False
+c487ae-Passed-8,c487ae,A5,structure,Passed,html,scored,5.0,100.0,0.0,100%,False
+c487ae-Passed-9,c487ae,A5,structure,Passed,html,scored,5.0,100.0,0.0,100%,False
+c487ae-Passed-10,c487ae,A5,structure,Passed,html,not-applicable,,,0.0,"The page has no buttons, links or form fields to label.",False
+c487ae-Passed-11,c487ae,A5,structure,Passed,html,scored,5.0,100.0,0.0,100%,False
+c487ae-Failed-1,c487ae,A5,structure,Failed,html,scored,0.0,0.0,0.0,0%,True
+c487ae-Failed-2,c487ae,A5,structure,Failed,html,scored,0.0,0.0,0.0,0%,True
+c487ae-Failed-3,c487ae,A5,structure,Failed,html,scored,0.0,0.0,0.0,0%,True
+c487ae-Failed-4,c487ae,A5,structure,Failed,html,scored,0.0,0.0,0.0,0%,True
+c487ae-Failed-5,c487ae,A5,structure,Failed,html,scored,0.0,0.0,0.0,0%,True
+c487ae-Failed-6,c487ae,A5,structure,Failed,html,scored,0.0,0.0,0.0,0%,True
+c487ae-Failed-7,c487ae,A5,structure,Failed,html,scored,0.0,0.0,0.0,0%,True
+c487ae-Failed-8,c487ae,A5,structure,Failed,html,scored,0.0,0.0,0.0,0%,True
+c487ae-Failed-9,c487ae,A5,structure,Failed,html,not-applicable,,,0.0,"The page has no buttons, links or form fields to label.",False
+c487ae-Failed-10,c487ae,A5,structure,Failed,html,scored,0.0,0.0,0.0,0%,True
+c487ae-Failed-11,c487ae,A5,structure,Failed,html,scored,0.0,0.0,0.0,0%,True
+c487ae-Inapplicable-1,c487ae,A5,structure,Inapplicable,html,scored,5.0,100.0,0.0,100%,False
+c487ae-Inapplicable-2,c487ae,A5,structure,Inapplicable,html,not-applicable,,,0.0,"The page has no buttons, links or form fields to label.",False
+c487ae-Inapplicable-3,c487ae,A5,structure,Inapplicable,html,not-applicable,,,0.0,"The page has no buttons, links or form fields to label.",False
+c487ae-Inapplicable-4,c487ae,A5,structure,Inapplicable,html,not-applicable,,,0.0,"The page has no buttons, links or form fields to label.",False
+c487ae-Inapplicable-5,c487ae,A5,structure,Inapplicable,html,not-applicable,,,0.0,"The page has no buttons, links or form fields to label.",False
+c487ae-Inapplicable-6,c487ae,A5,structure,Inapplicable,html,not-applicable,,,0.0,"The page has no buttons, links or form fields to label.",False
+e086e5-Passed-1,e086e5,A5,structure,Passed,html,scored,5.0,100.0,0.0,100%,False
+e086e5-Passed-2,e086e5,A5,structure,Passed,html,scored,5.0,100.0,0.0,100%,False
+e086e5-Passed-3,e086e5,A5,structure,Passed,html,scored,5.0,100.0,0.0,100%,False
+e086e5-Passed-4,e086e5,A5,structure,Passed,html,scored,5.0,100.0,0.0,100%,False
+e086e5-Passed-5,e086e5,A5,structure,Passed,html,scored,5.0,100.0,0.0,100%,False
+e086e5-Passed-6,e086e5,A5,structure,Passed,html,scored,5.0,100.0,0.0,100%,False
+e086e5-Passed-7,e086e5,A5,structure,Passed,html,scored,5.0,100.0,0.0,100%,False
+e086e5-Passed-8,e086e5,A5,structure,Passed,html,scored,5.0,100.0,0.0,100%,False
+e086e5-Passed-9,e086e5,A5,structure,Passed,html,scored,5.0,100.0,0.0,100%,False
+e086e5-Failed-1,e086e5,A5,structure,Failed,html,scored,0.0,0.0,0.0,0%,True
+e086e5-Failed-2,e086e5,A5,structure,Failed,html,scored,0.0,0.0,0.0,0%,True
+e086e5-Failed-3,e086e5,A5,structure,Failed,html,scored,0.0,0.0,0.0,0%,True
+e086e5-Failed-4,e086e5,A5,structure,Failed,html,scored,0.0,0.0,0.0,0%,True
+e086e5-Failed-5,e086e5,A5,structure,Failed,html,scored,0.0,0.0,0.0,0%,True
+e086e5-Failed-6,e086e5,A5,structure,Failed,html,scored,0.0,0.0,0.0,0%,True
+e086e5-Failed-7,e086e5,A5,structure,Failed,html,scored,0.0,0.0,0.0,0%,True
+e086e5-Failed-8,e086e5,A5,structure,Failed,html,scored,0.0,0.0,0.0,0%,True
+e086e5-Failed-9,e086e5,A5,structure,Failed,html,scored,0.0,0.0,0.0,0%,True
+e086e5-Inapplicable-1,e086e5,A5,structure,Inapplicable,html,not-applicable,,,0.0,"The page has no buttons, links or form fields to label.",False
+e086e5-Inapplicable-2,e086e5,A5,structure,Inapplicable,html,not-applicable,,,0.0,"The page has no buttons, links or form fields to label.",False
+e086e5-Inapplicable-3,e086e5,A5,structure,Inapplicable,html,scored,5.0,100.0,0.0,100%,False
+7d6734-Passed-1,7d6734,A1,structure,Passed,html,scored,5.0,100.0,0.0,100%,False
+7d6734-Passed-2,7d6734,A1,structure,Passed,html,scored,5.0,100.0,0.0,100%,False
+7d6734-Passed-3,7d6734,A1,structure,Passed,html,scored,5.0,100.0,0.0,100%,False
+7d6734-Failed-1,7d6734,A1,structure,Failed,html,scored,0.0,0.0,0.0,0%,True
+7d6734-Failed-2,7d6734,A1,structure,Failed,html,scored,0.0,0.0,0.0,0%,True
+7d6734-Failed-3,7d6734,A1,structure,Failed,html,scored,0.0,0.0,0.0,0%,True
+7d6734-Failed-4,7d6734,A1,structure,Failed,html,scored,0.0,0.0,0.0,0%,True
+7d6734-Inapplicable-1,7d6734,A1,structure,Inapplicable,html,not-applicable,,,0.0,"The page has no images, so there is nothing to describe.",False
+7d6734-Inapplicable-2,7d6734,A1,structure,Inapplicable,html,not-applicable,,,0.0,"The page has no images, so there is nothing to describe.",False
+7d6734-Inapplicable-3,7d6734,A1,structure,Inapplicable,html,not-applicable,,,0.0,"The page has no images, so there is nothing to describe.",False
+oj04fd-Passed-1,oj04fd,A3,structure,Passed,html,scored,5.0,100.0,,100%,False
+oj04fd-Passed-2,oj04fd,A3,structure,Passed,html,scored,5.0,100.0,,100%,False
+oj04fd-Passed-3,oj04fd,A3,structure,Passed,html,scored,5.0,100.0,,100%,False
+oj04fd-Passed-4,oj04fd,A3,structure,Passed,html,scored,5.0,100.0,,100%,False
+oj04fd-Failed-1,oj04fd,A3,structure,Failed,html,scored,0.0,0.0,,0%,True
+oj04fd-Inapplicable-1,oj04fd,A3,structure,Inapplicable,html,not-applicable,,,,The page has no interactive elements to test with the keyboard.,False
+oj04fd-Inapplicable-2,oj04fd,A3,structure,Inapplicable,html,not-applicable,,,,The page has no interactive elements to test with the keyboard.,False
+bf051a-Passed-1,bf051a,A4,structure,Passed,html,scored,5.0,100.0,0.0,100%,False
+bf051a-Passed-2,bf051a,A4,structure,Passed,html,scored,5.0,100.0,0.0,100%,False
+bf051a-Failed-1,bf051a,A4,structure,Failed,html,scored,2.0,50.0,0.0,50%,True
+bf051a-Failed-2,bf051a,A4,structure,Failed,html,scored,2.0,50.0,0.0,50%,True
+bf051a-Failed-3,bf051a,A4,structure,Failed,html,scored,3.0,75.0,0.0,75%,True
+bf051a-Failed-4,bf051a,A4,structure,Failed,html,scored,3.0,75.0,0.0,75%,True
+bf051a-Inapplicable-1,bf051a,A4,structure,Inapplicable,svg,scored,5.0,100.0,0.0,100%,False
+b5c3f8-Passed-1,b5c3f8,A4,structure,Passed,html,scored,5.0,100.0,0.0,100%,False
+b5c3f8-Failed-1,b5c3f8,A4,structure,Failed,html,scored,0.0,0.0,0.0,0%,True
+b5c3f8-Failed-2,b5c3f8,A4,structure,Failed,html,scored,0.0,0.0,0.0,0%,True
+b5c3f8-Failed-3,b5c3f8,A4,structure,Failed,html,scored,0.0,0.0,0.0,0%,True
+b5c3f8-Failed-4,b5c3f8,A4,structure,Failed,html,scored,2.0,50.0,0.0,50%,True
+b5c3f8-Inapplicable-1,b5c3f8,A4,structure,Inapplicable,svg,scored,5.0,100.0,0.0,100%,False
+b5c3f8-Inapplicable-2,b5c3f8,A4,structure,Inapplicable,xml,scored,5.0,100.0,0.0,100%,False
+qt1vmo-Passed-1,qt1vmo,A1,meaning,Passed,html,scored,5.0,100.0,0.0,100%,False
+qt1vmo-Passed-2,qt1vmo,A1,meaning,Passed,html,scored,5.0,100.0,0.0,100%,False
+qt1vmo-Passed-3,qt1vmo,A1,meaning,Passed,html,not-applicable,,,0.0,"The page has no images, so there is nothing to describe.",False
+qt1vmo-Failed-1,qt1vmo,A1,meaning,Failed,html,scored,5.0,100.0,0.0,100%,False
+qt1vmo-Failed-2,qt1vmo,A1,meaning,Failed,html,scored,5.0,100.0,0.0,100%,False
+qt1vmo-Failed-3,qt1vmo,A1,meaning,Failed,html,not-applicable,,,0.0,"The page has no images, so there is nothing to describe.",False
+qt1vmo-Inapplicable-1,qt1vmo,A1,meaning,Inapplicable,html,scored,5.0,100.0,0.0,100%,False
+qt1vmo-Inapplicable-2,qt1vmo,A1,meaning,Inapplicable,html,scored,5.0,100.0,0.0,100%,False
+qt1vmo-Inapplicable-3,qt1vmo,A1,meaning,Inapplicable,html,not-applicable,,,0.0,"The page has no images, so there is nothing to describe.",False
+qt1vmo-Inapplicable-4,qt1vmo,A1,meaning,Inapplicable,html,not-applicable,,,0.0,"The page has no images, so there is nothing to describe.",False
+qt1vmo-Inapplicable-5,qt1vmo,A1,meaning,Inapplicable,html,not-applicable,,,0.0,"The page has no images, so there is nothing to describe.",False
+qt1vmo-Inapplicable-6,qt1vmo,A1,meaning,Inapplicable,html,not-applicable,,,0.0,"The page has no images, so there is nothing to describe.",False
+qt1vmo-Inapplicable-7,qt1vmo,A1,meaning,Inapplicable,html,not-applicable,,,0.0,"The page has no images, so there is nothing to describe.",False
+qt1vmo-Inapplicable-8,qt1vmo,A1,meaning,Inapplicable,html,not-applicable,,,0.0,"The page has no images, so there is nothing to describe.",False
+qt1vmo-Inapplicable-9,qt1vmo,A1,meaning,Inapplicable,html,scored,5.0,100.0,0.0,100%,False
+qt1vmo-Inapplicable-10,qt1vmo,A1,meaning,Inapplicable,html,not-applicable,,,0.0,"The page has no images, so there is nothing to describe.",False
+cc0f0a-Passed-1,cc0f0a,A5,meaning,Passed,html,scored,5.0,100.0,0.0,100%,False
+cc0f0a-Passed-2,cc0f0a,A5,meaning,Passed,html,scored,5.0,100.0,0.0,100%,False
+cc0f0a-Passed-3,cc0f0a,A5,meaning,Passed,html,scored,5.0,100.0,0.0,100%,False
+cc0f0a-Passed-4,cc0f0a,A5,meaning,Passed,html,scored,5.0,100.0,0.0,100%,False
+cc0f0a-Passed-5,cc0f0a,A5,meaning,Passed,html,scored,5.0,100.0,0.0,100%,False
+cc0f0a-Passed-6,cc0f0a,A5,meaning,Passed,html,scored,5.0,100.0,0.0,100%,False
+cc0f0a-Passed-7,cc0f0a,A5,meaning,Passed,html,scored,5.0,100.0,0.0,100%,False
+cc0f0a-Failed-1,cc0f0a,A5,meaning,Failed,html,scored,5.0,100.0,0.0,100%,False
+cc0f0a-Failed-2,cc0f0a,A5,meaning,Failed,html,scored,5.0,100.0,0.0,100%,False
+cc0f0a-Failed-3,cc0f0a,A5,meaning,Failed,html,scored,5.0,100.0,0.0,100%,False
+cc0f0a-Failed-4,cc0f0a,A5,meaning,Failed,html,scored,5.0,100.0,0.0,100%,False
+cc0f0a-Failed-5,cc0f0a,A5,meaning,Failed,html,scored,5.0,100.0,0.0,100%,False
+cc0f0a-Failed-6,cc0f0a,A5,meaning,Failed,html,scored,5.0,100.0,0.0,100%,False
+cc0f0a-Inapplicable-1,cc0f0a,A5,meaning,Inapplicable,html,not-applicable,,,0.0,"The page has no buttons, links or form fields to label.",False
+cc0f0a-Inapplicable-2,cc0f0a,A5,meaning,Inapplicable,html,scored,5.0,100.0,0.0,100%,False
+cc0f0a-Inapplicable-3,cc0f0a,A5,meaning,Inapplicable,html,scored,5.0,100.0,0.0,100%,False
+23a2a8-Passed-1,23a2a8,A1,structure,Passed,html,scored,5.0,100.0,0.0,100%,False
+23a2a8-Passed-2,23a2a8,A1,structure,Passed,html,scored,5.0,100.0,0.0,100%,False
+23a2a8-Passed-3,23a2a8,A1,structure,Passed,html,scored,5.0,100.0,0.0,100%,False
+23a2a8-Passed-4,23a2a8,A1,structure,Passed,html,scored,5.0,100.0,0.0,100%,False
+23a2a8-Passed-5,23a2a8,A1,structure,Passed,html,scored,5.0,100.0,0.0,100%,False
+23a2a8-Passed-6,23a2a8,A1,structure,Passed,html,scored,5.0,100.0,0.0,100%,False
+23a2a8-Passed-7,23a2a8,A1,structure,Passed,html,scored,5.0,100.0,0.0,100%,False
+23a2a8-Passed-8,23a2a8,A1,structure,Passed,html,scored,5.0,100.0,0.0,100%,False
+23a2a8-Failed-1,23a2a8,A1,structure,Failed,html,scored,0.0,0.0,0.0,0%,True
+23a2a8-Failed-2,23a2a8,A1,structure,Failed,html,scored,0.0,0.0,0.0,0%,True
+23a2a8-Failed-3,23a2a8,A1,structure,Failed,html,scored,0.0,0.0,0.0,0%,True
+23a2a8-Failed-4,23a2a8,A1,structure,Failed,html,scored,0.0,0.0,0.0,0%,True
+23a2a8-Failed-5,23a2a8,A1,structure,Failed,html,scored,0.0,0.0,0.0,0%,True
+23a2a8-Inapplicable-1,23a2a8,A1,structure,Inapplicable,html,not-applicable,,,0.0,"The page has no images, so there is nothing to describe.",False
+23a2a8-Inapplicable-2,23a2a8,A1,structure,Inapplicable,html,not-applicable,,,0.0,"The page has no images, so there is nothing to describe.",False
+23a2a8-Inapplicable-3,23a2a8,A1,structure,Inapplicable,html,not-applicable,,,0.0,"The page has no images, so there is nothing to describe.",False
+23a2a8-Inapplicable-4,23a2a8,A1,structure,Inapplicable,html,not-applicable,,,0.0,"The page has no images, so there is nothing to describe.",False
+9eb3f6-Passed-1,9eb3f6,A1,meaning,Passed,html,scored,5.0,100.0,0.0,100%,False
+9eb3f6-Passed-2,9eb3f6,A1,meaning,Passed,html,scored,5.0,100.0,0.0,100%,False
+9eb3f6-Passed-3,9eb3f6,A1,meaning,Passed,html,scored,5.0,100.0,0.0,100%,False
+9eb3f6-Passed-4,9eb3f6,A1,meaning,Passed,html,scored,5.0,100.0,0.0,100%,False
+9eb3f6-Passed-5,9eb3f6,A1,meaning,Passed,html,scored,5.0,100.0,0.0,100%,False
+9eb3f6-Passed-6,9eb3f6,A1,meaning,Passed,html,scored,5.0,100.0,0.0,100%,False
+9eb3f6-Failed-1,9eb3f6,A1,meaning,Failed,html,scored,5.0,100.0,0.0,100%,False
+9eb3f6-Failed-2,9eb3f6,A1,meaning,Failed,html,scored,5.0,100.0,0.0,100%,False
+9eb3f6-Failed-3,9eb3f6,A1,meaning,Failed,html,scored,5.0,100.0,0.0,100%,False
+9eb3f6-Failed-4,9eb3f6,A1,meaning,Failed,html,scored,5.0,100.0,0.0,100%,False
+9eb3f6-Failed-5,9eb3f6,A1,meaning,Failed,html,scored,5.0,100.0,0.0,100%,False
+9eb3f6-Inapplicable-1,9eb3f6,A1,meaning,Inapplicable,html,scored,5.0,100.0,0.0,100%,False
+9eb3f6-Inapplicable-2,9eb3f6,A1,meaning,Inapplicable,html,not-applicable,,,0.0,"The page has no images, so there is nothing to describe.",False
+9eb3f6-Inapplicable-3,9eb3f6,A1,meaning,Inapplicable,html,scored,5.0,100.0,0.0,100%,False
+9eb3f6-Inapplicable-4,9eb3f6,A1,meaning,Inapplicable,html,scored,5.0,100.0,0.0,100%,False

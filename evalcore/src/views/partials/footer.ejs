@@ -1,0 +1,18 @@
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <a href="/"><img class="logo logo-wordmark" src="/img/evalcore-logo-wordmark.png" alt="EvalCore"></a>
+      <p>Automatic website evaluation: accessibility, usability, performance and security in one clear report.</p>
+    </div>
+    <nav class="footer-links" aria-label="Footer">
+      <% if (locals.currentUser) { %>
+        <a href="/">New scan</a>
+        <a href="/scans">My scans</a>
+      <% } else { %>
+        <a href="/login">Log in</a>
+        <a href="/register">Create account</a>
+      <% } %>
+    </nav>
+  </div>
+  <p class="footer-bottom">&copy; <%= new Date().getFullYear() %> EvalCore. Your scans are private and are deleted automatically after 30 days.</p>
+</footer>

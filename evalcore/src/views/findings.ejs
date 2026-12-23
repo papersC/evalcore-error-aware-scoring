@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <%- include('partials/head', { title: 'Findings' }) %>
+</head>
+<body>
+  <div class="app">
+    <%- include('partials/header', { active: 'new' }) %>
+    <main class="page-shell">
+      <%- include('partials/page-title', { back: '/scan/' + scan.id, eyebrow: 'DETAILED RESULTS', heading: 'Findings', subtitle: scan.url + ' · ' + view.total + (view.total === 1 ? ' issue' : ' issues') + ' found' }) %>
+
+      <div class="filter-bar">
+        <span>Filter by category</span>
+        <div class="filter-pills" role="group" aria-label="Filter findings by category">
+          <% view.filters.forEach(function (item) { %>
+            <a class="<%= view.selected === item ? 'selected' : '' %>" href="/scan/<%= scan.id %>/findings<%= item === 'All' ? '' : '?category=' + item %>" <% if (view.selected === item) { %>aria-current="true"<% } %>><%= item %></a>
+          <% }); %>
+        </div>
+      </div>
+
+      <div class="findings-layout">
+        <div>
+          <% if (view.groups.length === 0) { %>
+            <p class="page-note">No issues found<%= view.selected === 'All' ? '' : ' in ' + view.selected %>.</p>
+          <% } %>
+          <% view.groups.forEach(function (group) { %>
+            <section class="finding-group">
+              <div class="finding-group-heading">
+                <span class="severity <%= group.key %>"><%- icon(group.icon, 15) %><%= group.severity %></span>
+                <span><%= group.items.length %> <%= group.items.length === 1 ? 'issue' : 'issues' %></span>
+              </div>
+              <div class="finding-list">
+                <% group.items.forEach(function (finding) { %>
+                  <article class="finding-card">
+                    <div class="finding-symbol <%= finding.key %>"><%- icon(finding.icon) %></div>
+                    <div class="finding-body">
+                      <div class="finding-meta"><span><%= finding.code %></span><span><%= finding.category %></span></div>
+                      <h3><%= finding.title %></h3>
+                      <p><%= finding.description %></p>
+                      <% if (finding.evidence) { %>
+                        <details class="finding-evidence">
+                          <summary>Show evidence (<%= finding.evidence.count %>)</summary>
+                          <% finding.evidence.groups.forEach(function (group) { %>
+                            <h4><%= group.title %></h4>
+                            <ul>
+                              <% group.items.forEach(function (item) { %>
+                                <li>
+                                  <% if (item.label) { %><strong><%= item.label %></strong><br><% } %>
+                                  <% if (item.selector) { %><span class="selector"><%= item.selector %></span><br><% } %>
+                                  <% if (item.html) { %><code><%= item.html %></code><% } %>
+                                  <% if (item.detail) { %><br><span class="detail"><%= item.detail %></span><% } %>
+                                </li>
+                              <% }); %>
+                              <% if (group.more > 0) { %><li>and <%= group.more %> more</li><% } %>
+                            </ul>
+                          <% }); %>
+                        </details>
+                      <% } %>
+                    </div>
+                  </article>
+                <% }); %>
+              </div>
+            </section>
+          <% }); %>
+        </div>
+        <aside class="next-step-card">
+          <span class="aside-icon"><%- icon('file') %></span>
+          <h2>Ready to improve?</h2>
+          <p>See clear fixes in priority order, with simple steps for each issue.</p>
+          <a class="button primary" href="/scan/<%= scan.id %>/recommendations">View recommendations <%- icon('arrow-right') %></a>
+        </aside>
+      </div>
+    </main>
+    <%- include('partials/footer') %>
+  </div>
+</body>
+</html>

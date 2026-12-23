@@ -1,0 +1,145 @@
+/* Colours that follow the score, and messages that are easy to read.
+   This file is loaded after style.css and only changes what is listed here. */
+
+/* The score ring (dark background): the colour follows the rating and the ring is filled to the score. */
+.overall-score .score-ring {
+  background: conic-gradient(var(--tone, #9db0bc) 0 var(--p, 0%), rgba(255, 255, 255, 0.11) var(--p, 0%) 100%);
+}
+.score-ring.tone-poor { --tone: #ff8a80; }
+.score-ring.tone-needs { --tone: #ffa94d; }
+.score-ring.tone-acceptable { --tone: #f2c94c; }
+.score-ring.tone-good { --tone: #4cd08f; }
+.score-ring.tone-excellent { --tone: #34d399; }
+
+/* The bars of the four areas (white background): the colour follows the rating. */
+.category-card .mini-track span {
+  background: var(--tone, #8a97a3);
+}
+.mini-track.tone-poor { --tone: #c0392b; }
+.mini-track.tone-needs { --tone: #c2610f; }
+.mini-track.tone-acceptable { --tone: #a77700; }
+.mini-track.tone-good { --tone: #1f8a5b; }
+.mini-track.tone-excellent { --tone: #15803d; }
+
+/* The messages in the dark top part of the home page (contrast 4.5:1 or more). */
+.hero .hero-inner > p.form-error {
+  background: #fbedeb;
+  border: 1px solid #efc4c1;
+  border-radius: 8px;
+  color: #a33230;
+  font-size: 15px;
+  font-weight: 600;
+  margin: 24px auto 0;
+  max-width: 790px;
+  padding: 12px 16px;
+}
+.hero .hero-inner > p.notice-banner {
+  background: #eaf6ef;
+  border: 1px solid #bfe0cd;
+  color: #1f5c3a;
+  margin: 24px auto 0;
+  max-width: 790px;
+}
+
+/* The fill of the score ring: ring-N means N percent. */
+.ring-0 { --p: 0%; }
+.ring-1 { --p: 1%; }
+.ring-2 { --p: 2%; }
+.ring-3 { --p: 3%; }
+.ring-4 { --p: 4%; }
+.ring-5 { --p: 5%; }
+.ring-6 { --p: 6%; }
+.ring-7 { --p: 7%; }
+.ring-8 { --p: 8%; }
+.ring-9 { --p: 9%; }
+.ring-10 { --p: 10%; }
+.ring-11 { --p: 11%; }
+.ring-12 { --p: 12%; }
+.ring-13 { --p: 13%; }
+.ring-14 { --p: 14%; }
+.ring-15 { --p: 15%; }
+.ring-16 { --p: 16%; }
+.ring-17 { --p: 17%; }
+.ring-18 { --p: 18%; }
+.ring-19 { --p: 19%; }
+.ring-20 { --p: 20%; }
+.ring-21 { --p: 21%; }
+.ring-22 { --p: 22%; }
+.ring-23 { --p: 23%; }
+.ring-24 { --p: 24%; }
+.ring-25 { --p: 25%; }
+.ring-26 { --p: 26%; }
+.ring-27 { --p: 27%; }
+.ring-28 { --p: 28%; }
+.ring-29 { --p: 29%; }
+.ring-30 { --p: 30%; }
+.ring-31 { --p: 31%; }
+.ring-32 { --p: 32%; }
+.ring-33 { --p: 33%; }
+.ring-34 { --p: 34%; }
+.ring-35 { --p: 35%; }
+.ring-36 { --p: 36%; }
+.ring-37 { --p: 37%; }
+.ring-38 { --p: 38%; }
+.ring-39 { --p: 39%; }
+.ring-40 { --p: 40%; }
+.ring-41 { --p: 41%; }
+.ring-42 { --p: 42%; }
+.ring-43 { --p: 43%; }
+.ring-44 { --p: 44%; }
+.ring-45 { --p: 45%; }
+.ring-46 { --p: 46%; }
+.ring-47 { --p: 47%; }
+.ring-48 { --p: 48%; }
+.ring-49 { --p: 49%; }
+.ring-50 { --p: 50%; }
+.ring-51 { --p: 51%; }
+.ring-52 { --p: 52%; }
+.ring-53 { --p: 53%; }
+.ring-54 { --p: 54%; }
+.ring-55 { --p: 55%; }
+.ring-56 { --p: 56%; }
+.ring-57 { --p: 57%; }
+.ring-58 { --p: 58%; }
+.ring-59 { --p: 59%; }
+.ring-60 { --p: 60%; }
+.ring-61 { --p: 61%; }
+.ring-62 { --p: 62%; }
+.ring-63 { --p: 63%; }
+.ring-64 { --p: 64%; }
+.ring-65 { --p: 65%; }
+.ring-66 { --p: 66%; }
+.ring-67 { --p: 67%; }
+.ring-68 { --p: 68%; }
+.ring-69 { --p: 69%; }
+.ring-70 { --p: 70%; }
+.ring-71 { --p: 71%; }
+.ring-72 { --p: 72%; }
+.ring-73 { --p: 73%; }
+.ring-74 { --p: 74%; }
+.ring-75 { --p: 75%; }
+.ring-76 { --p: 76%; }
+.ring-77 { --p: 77%; }
+.ring-78 { --p: 78%; }
+.ring-79 { --p: 79%; }
+.ring-80 { --p: 80%; }
+.ring-81 { --p: 81%; }
+.ring-82 { --p: 82%; }
+.ring-83 { --p: 83%; }
+.ring-84 { --p: 84%; }
+.ring-85 { --p: 85%; }
+.ring-86 { --p: 86%; }
+.ring-87 { --p: 87%; }
+.ring-88 { --p: 88%; }
+.ring-89 { --p: 89%; }
+.ring-90 { --p: 90%; }
+.ring-91 { --p: 91%; }
+.ring-92 { --p: 92%; }
+.ring-93 { --p: 93%; }
+.ring-94 { --p: 94%; }
+.ring-95 { --p: 95%; }
+.ring-96 { --p: 96%; }
+.ring-97 { --p: 97%; }
+.ring-98 { --p: 98%; }
+.ring-99 { --p: 99%; }
+.ring-100 { --p: 100%; }

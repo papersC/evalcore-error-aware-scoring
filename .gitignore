@@ -1,0 +1,11 @@
+node_modules/
+.env
+__pycache__/
+*.aux
+*.log
+*.bbl
+*.blg
+*.out
+*.fdb_latexmk
+*.fls
+*.spl
